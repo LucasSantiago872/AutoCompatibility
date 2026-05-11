@@ -26,7 +26,7 @@ function Salvar()
         senhaUsuario: Senha
     };
 //verificar se os dados estão corretos
-    console.log("Dados prontos para o C#:", dadosParaOBack);
+    console.log("Dados corretos:", dadosParaOBack);
     alert("Dados capturados!");
 
     confirm("Cadastro realizado com sucesso");
