@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>Cadastro</h1>
+        <p class="page-subtitle">Crie sua conta para acessar o sistema</p>
+
+        <div>
+            <input type="text" id="txtNome" placeholder="Nome Completo"/>
+        </div>
+        <div>
+            <input type="text" id="txtUsuario" placeholder="Digite seu Usuário"/>
+        </div>
+        <div>
+            <input type="text" id="txtEmail" placeholder="Digite seu Email"/>
+        </div>
+        <div>
+            <input type="password" id="txtPassword" placeholder="Digite sua senha"/>
+        </div>
+
+        <div class="actions">
+            <input type="button" id="btnSalvarCadastro" value="Salvar" onclick="Salvar()"/>
+        </div>
+
+        <div class="link-row">
+            <a href="index.html">Já tem login? Voltar para o formulário</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

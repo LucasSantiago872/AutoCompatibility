@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    /* Background tipo asfalto/pista com iluminação de garagem */
+    background: radial-gradient(circle at top left, rgba(255, 215, 0, 0.15), transparent 40%),
+                linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+    color: #e0e0e0;
+    font-family: 'Orbitron', 'Segoe UI', sans-serif; /* Orbitron dá o ar futurista/painel de carro */
+}
+
+.card {
+    width: 100%;
+    max-width: 420px;
+    padding: 34px 30px;
+    border-radius: 12px; /* Menos arredondado para parecer peça metálica */
+    /* Efeito de Fibra de Carbono sutil */
+    background: linear-gradient(45deg, #111 25%, #1a1a1a 25%, #1a1a1a 50%, #111 50%, #111 75%, #1a1a1a 75%, #1a1a1a 100%);
+    background-size: 4px 4px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), inset 0 0 20px rgba(255, 255, 255, 0.02);
+    border: 2px solid #333;
+    border-left: 5px solid #ffd700; /* Detalhe em dourado metálico "racing" */
+}
+
+h1 {
+    margin: 0 0 10px;
+    font-size: 2rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.8), 2px 2px 0px #daa520;
+}
+
+.page-subtitle {
+    margin: 0 0 24px;
+    color: #aaa;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #ffed4e;
+    text-decoration: none;
+}
+
+.card > div {
+    margin-bottom: 16px;
+}
+
+/* Inputs simulando medidores ou metal polido */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 4px;
+    border: 1px solid #444;
+    background: #0a0a0a;
+    color: #00ffcc; /* Cor de painel digital antigo ou moderno */
+    font-family: monospace;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+input[type="text"]::placeholder,
+input[type="password"]::placeholder {
+    color: #555;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #ffd700;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    background: #000;
+}
+
+.actions {
+    display: grid;
+    gap: 14px;
+}
+
+input[type="button"] {
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 4px;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Botão Principal: Dourado Metálico */
+#btnEntrar,
+#btnSalvarCadastro {
+    background: linear-gradient(135deg, #ffd700, #daa520);
+    color: #000;
+    box-shadow: 0 4px 0 #b8860b;
+}
+
+#btnEntrar:hover,
+#btnSalvarCadastro:hover {
+    background: linear-gradient(135deg, #ffed4e, #ffd700);
+    transform: scale(1.02);
+}
+
+#btnEntrar:active,
+#btnSalvarCadastro:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #b8860b;
+}
+
+/* Botão Secundário: Estilo Metálico Dourado */
+#btnCadastrar,
+#btnVoltar {
+    background: linear-gradient(135deg, #333, #555);
+    color: #ffd700;
+    border: 1px solid #daa520;
+}
+
+#btnCadastrar:hover,
+#btnVoltar:hover {
+    background: linear-gradient(135deg, #444, #666);
+    border-color: #ffd700;
+}
+
+.link-row {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
+
+@media (max-width: 520px) {
+    .card {
+        padding: 28px 22px;
+        border-radius: 0;
+    }
+}
