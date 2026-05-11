@@ -1,0 +1,57 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0" version="29.6.4">
+  <diagram name="Página-1" id="aozZbeCzxsoSmBDK1ubG">
+    <mxGraphModel dx="2595" dy="1058" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-5" edge="1" parent="1" source="MrhNs-h5BpABGNLKb4QN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-220" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="inicio" vertex="1">
+          <mxGeometry height="80" width="120" x="-280" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Seleciona dados do veiculo" vertex="1">
+          <mxGeometry height="70" width="220" x="-330" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Clicar em buscar" vertex="1">
+          <mxGeometry height="70" width="220" x="-340" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-10" edge="1" parent="1" source="MrhNs-h5BpABGNLKb4QN-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.538;entryY=-0.058;entryDx=0;entryDy=0;entryPerimeter=0;" target="MrhNs-h5BpABGNLKb4QN-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-14" edge="1" parent="1" source="MrhNs-h5BpABGNLKb4QN-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="MrhNs-h5BpABGNLKb4QN-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-230" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Processar requisição" vertex="1">
+          <mxGeometry height="60" width="190" x="-325" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-12" edge="1" parent="1" source="MrhNs-h5BpABGNLKb4QN-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.53;entryY=-0.022;entryDx=0;entryDy=0;entryPerimeter=0;" target="MrhNs-h5BpABGNLKb4QN-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-19" edge="1" parent="1" source="MrhNs-h5BpABGNLKb4QN-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MrhNs-h5BpABGNLKb4QN-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Obter peças compatíveis" vertex="1">
+          <mxGeometry height="60" width="190" x="-325" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-17" edge="1" parent="1" source="MrhNs-h5BpABGNLKb4QN-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="MrhNs-h5BpABGNLKb4QN-18">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-15" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Exibe o resultado" vertex="1">
+          <mxGeometry height="60" width="160" x="-310" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="MrhNs-h5BpABGNLKb4QN-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="fim" vertex="1">
+          <mxGeometry height="80" width="120" x="-285" y="1000" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
